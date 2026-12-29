@@ -68,11 +68,7 @@ The Major Project includes:
 
 ## Author
 
-**Sanjana Thawait**  
-B.Tech CSE (Cybersecurity)  
-ERP: 6604710  
-5th Semester  
-Rungta College of Engineering and Technology  
+**Sanjana Thawait
 
 
 
